@@ -1,0 +1,54 @@
+# Byte files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Migrations
+**/migrations/**
+!**/migrations
+!**/migrations/__init__.py
+
+# static files
+**/images/**
+
+# Django collected/static/media
+staticfiles/
+media/
+
+# Environment files
+.env
+.env.*
+
+# SQLite databases (general)
+*.sqlite3
+
+# OS/editor
+.DS_Store
+.vscode/
+
+
+# Local IDE files
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local Test files
+.tests/
+*.test
+
+# Documentation skips
+docs/**
